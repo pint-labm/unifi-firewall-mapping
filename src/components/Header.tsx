@@ -34,7 +34,7 @@ export function Header({
   }
 
   return (
-    <header className="flex items-center justify-between px-6 py-4 border-b border-[var(--color-border)] bg-[var(--color-surface)] sticky top-0 z-10">
+    <header className="flex items-center justify-between px-6 py-3.5 border-b border-[var(--color-border)] bg-[var(--color-surface)] sticky top-0 z-10">
       <h1 className="text-base font-semibold text-[var(--color-text)]">{title}</h1>
       <div className="flex items-center gap-3">
         {demoMode && (
@@ -47,7 +47,7 @@ export function Header({
           <select
             value={selectedHostId ?? ''}
             onChange={(e) => onHostChange(e.target.value)}
-            className="bg-[var(--color-surface-2)] border border-[var(--color-border)] rounded-lg px-3 py-1.5 text-sm text-[var(--color-text)] cursor-pointer"
+            className="bg-[var(--color-bg)] border border-[var(--color-border)] rounded-lg px-3 py-1.5 text-sm text-[var(--color-text)] cursor-pointer focus:outline-none focus:border-[var(--color-accent)]"
           >
             <option value="">Select host…</option>
             {hosts.map((h) => (
@@ -61,7 +61,7 @@ export function Header({
           <select
             value={selectedSiteId ?? ''}
             onChange={(e) => onSiteChange(e.target.value)}
-            className="bg-[var(--color-surface-2)] border border-[var(--color-border)] rounded-lg px-3 py-1.5 text-sm text-[var(--color-text)] cursor-pointer"
+            className="bg-[var(--color-bg)] border border-[var(--color-border)] rounded-lg px-3 py-1.5 text-sm text-[var(--color-text)] cursor-pointer focus:outline-none focus:border-[var(--color-accent)]"
           >
             <option value="">Select site…</option>
             {sites.map((s) => (

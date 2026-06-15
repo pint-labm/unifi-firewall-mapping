@@ -82,7 +82,7 @@ export function Overview({ settings }: Props) {
 
           {/* Zone summary */}
           <section>
-            <h2 className="text-sm font-semibold text-[var(--color-text-muted)] uppercase tracking-wider mb-3">
+            <h2 className="text-sm font-semibold text-[var(--color-text-muted)] mb-3">
               Network Zones
             </h2>
             <div className="flex flex-wrap gap-2">
@@ -104,7 +104,7 @@ export function Overview({ settings }: Props) {
           {/* Logging rules */}
           {recentLogging.length > 0 && (
             <section>
-              <h2 className="text-sm font-semibold text-[var(--color-text-muted)] uppercase tracking-wider mb-3">
+              <h2 className="text-sm font-semibold text-[var(--color-text-muted)] mb-3">
                 Logged Rules
               </h2>
               <div className="rounded-xl border border-[var(--color-border)] overflow-hidden">

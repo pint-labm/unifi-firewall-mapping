@@ -9,14 +9,12 @@ import type { AppSettings, Host, Site } from './types/unifi'
 
 const Overview = lazy(() => import('./pages/Overview').then((m) => ({ default: m.Overview })))
 const FirewallRules = lazy(() => import('./pages/FirewallRules').then((m) => ({ default: m.FirewallRules })))
-const ZoneMap = lazy(() => import('./pages/ZoneMap').then((m) => ({ default: m.ZoneMap })))
 const SettingsPage = lazy(() => import('./pages/Settings').then((m) => ({ default: m.SettingsPage })))
 const TrafficTracer = lazy(() => import('./pages/TrafficTracer').then((m) => ({ default: m.TrafficTracer })))
 
 const PAGE_TITLES: Record<string, string> = {
   '/': 'Overview',
   '/rules': 'Firewall Rules',
-  '/zones': 'Zone Map',
   '/trace': 'Traffic Tracer',
   '/settings': 'Settings',
 }
@@ -92,7 +90,6 @@ function AppShell({
             <Routes>
               <Route path="/" element={<Overview settings={settings} />} />
               <Route path="/rules" element={<FirewallRules settings={settings} />} />
-              <Route path="/zones" element={<ZoneMap settings={settings} />} />
               <Route path="/trace" element={<TrafficTracer settings={settings} />} />
               <Route
                 path="/settings"

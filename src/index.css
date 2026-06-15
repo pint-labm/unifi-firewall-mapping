@@ -1,31 +1,31 @@
-@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: 'Fira Sans', system-ui, sans-serif;
-  --font-mono: 'Fira Code', ui-monospace, monospace;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-  --color-bg: #020617;
-  --color-surface: #0f172a;
-  --color-surface-2: #1e293b;
-  --color-border: #334155;
-  --color-border-subtle: #1e293b;
-  --color-text: #f8fafc;
-  --color-text-muted: #94a3b8;
-  --color-text-dim: #475569;
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-2: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-border-subtle: #f1f5f9;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-dim: #94a3b8;
 
-  --color-accept: #22c55e;
-  --color-accept-bg: #052e16;
-  --color-accept-border: #166534;
-  --color-drop: #ef4444;
-  --color-drop-bg: #1c0606;
-  --color-drop-border: #7f1d1d;
-  --color-reject: #f97316;
-  --color-reject-bg: #1c0a00;
-  --color-reject-border: #7c2d12;
-  --color-accent: #3b82f6;
-  --color-accent-bg: #172554;
-  --color-accent-border: #1d4ed8;
+  --color-accept: #16a34a;
+  --color-accept-bg: #f0fdf4;
+  --color-accept-border: #bbf7d0;
+  --color-drop: #dc2626;
+  --color-drop-bg: #fef2f2;
+  --color-drop-border: #fecaca;
+  --color-reject: #ea580c;
+  --color-reject-bg: #fff7ed;
+  --color-reject-border: #fed7aa;
+  --color-accent: #2563eb;
+  --color-accent-bg: #eff6ff;
+  --color-accent-border: #bfdbfe;
 }
 
 * {
@@ -49,32 +49,4 @@ body {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
   border-radius: 4px;
-}
-
-.mono {
-  font-family: var(--font-mono);
-}
-
-/* React Flow overrides */
-.react-flow__background {
-  background: var(--color-bg) !important;
-}
-.react-flow__controls {
-  background: var(--color-surface) !important;
-  border: 1px solid var(--color-border) !important;
-  border-radius: 8px !important;
-}
-.react-flow__controls button {
-  background: var(--color-surface) !important;
-  border-bottom: 1px solid var(--color-border) !important;
-  color: var(--color-text-muted) !important;
-}
-.react-flow__controls button:hover {
-  background: var(--color-surface-2) !important;
-  color: var(--color-text) !important;
-}
-.react-flow__minimap {
-  background: var(--color-surface) !important;
-  border: 1px solid var(--color-border) !important;
-  border-radius: 8px !important;
 }
